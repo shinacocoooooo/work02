@@ -1,0 +1,80 @@
+@charset "UTF-8";
+/* CSS Document */
+#introduction {
+  background-color: #573F1C;
+  color: #fff;
+  position: relative;
+  text-align: center
+}
+.introduction__heading {
+  color: #fff;
+  font-family: 'Zen Maru Gothic', serif;
+  font-weight: 900;
+  font-size: clamp(1.2rem, 1.071rem + 1.602vw, 4rem);
+  max-width: 1200px;
+  line-height: 1.8;
+  display: inline-block;
+  position: relative;
+  padding-bottom: 12rem;
+}
+@media (max-width: 48em) {
+  .introduction__heading {
+    letter-spacing: 3px;
+  }
+}
+.fukidashi__inner{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+@media(max-width: 30.99rem) {
+	.fukidashi__inner{
+    gap: 2.675rem
+}
+}
+
+.apng-image {
+  width: 100%;
+  height: auto;
+  padding-top: 5.35rem;
+  animation: btn-animation 2s ease-in-out forwards;
+  text-align: center;
+}
+.apng-image img{
+  width: 60%;
+  height: auto;
+  margin: 0 auto;
+}
+@media(max-width: 54.99rem){
+.apng-image img{
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  padding-top: 5.35rem;
+  animation: btn-animation 2s ease-in-out forwards;
+    }
+}
+@keyframes jump_animation {
+  0% {
+    transform: scale(1.0, 1.0) translate(0, 0);
+  }
+  15% {
+    transform: scale(0.98, 0.9) translate(0, 5px);
+  }
+  30% {
+    transform: scale(1.02, 1.0) translate(0, 8px);
+  }
+  50% {
+    transform: scale(0.98, 1.05) translate(0, -8px);
+  }
+  70% {
+    transform: scale(1.0, 0.9) translate(0, 5px);
+  }
+  100% {
+    transform: scale(1.0, 1.0) translate(0, 0);
+  }
+  0%, 100% {
+    opacity: 1;
+  }
+}

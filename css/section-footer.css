@@ -1,0 +1,111 @@
+@charset "UTF-8";
+/* CSS Document */
+#section-footer{
+    background-color: #573F1C;
+}
+.footer-page__container{
+    margin: 0 auto;
+    position: relative;
+}
+.slider-footer__container{
+	display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    position: relative;
+    width: 100%;
+    height: calc(200px + 3rem + 200px + 3rem + 200px);
+}
+.footer-page{
+    width: 740px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    top: calc(10.7rem + 200px + 5rem);
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    background-image: linear-gradient(to right,transparent 0%,#573F1C 10%,#573F1C 90%,transparent 100%)
+}
+
+
+@media (min-width: 73.99rem) and (max-width: 101.99rem) {
+  .footer-page {
+    width: 32%;
+    height: auto;
+    top: 55vh;
+  }
+}
+@media (min-width: 30.99rem) and (max-width: 73.99rem) {
+  .footer-page {
+    width: 70%;
+  }
+}
+@media (max-width: 30.99rem) {
+  .footer-page {
+    width: 80%;
+	height: calc(2rem + 100px + 2rem);
+    top: calc(5.35rem + 100px + 5rem );
+    left: 50%;
+    gap: 0
+  }
+}
+#footer_title{
+    width: 100%;
+    height: 186px;
+    align-self: center;
+    z-index: 100;
+}
+@media (max-width: 102.99rem){
+	#footer_title{
+	width: 50%;
+	height: auto
+	}
+}
+
+
+.footer_image{
+    width: 500px;
+    align-self: center;
+    padding-top: 1rem;
+}
+.footer-logo__container{
+	padding-bottom: 2rem;
+    background-color: #F9FAE0;
+    text-align: center
+}
+.footer-logo__container img{
+    display: block;
+    margin: 0 auto;
+    width: 30%;
+}
+@media(max-width: 30.99rem) {
+    .footer-logo__container img{
+    width: 50%;
+    padding-top: 2rem;
+}
+}
+.slider-footer__container {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  position: relative;
+  width: 100%;
+  height: calc(200px + 3rem + 200px + 3rem + 200px + 3rem);
+  padding-top: 10.7rem; 
+}
+@media (max-width: 30.99rem) {
+	.slider-footer__container {
+	  height: calc(100px + 3rem + 100px + 3rem + 100px + 3rem);
+	  padding-top: 5.35rem; 
+	}
+}
+#products-slider01__footer, #products-slider02__footer, #products-slider03__footer{
+	width: 100%;
+	height: 200px;
+}
+.copy-right{
+    font-size: 0.75rem;
+    color: #573f1c;
+    padding: 1rem 0;
+}

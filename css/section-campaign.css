@@ -1,0 +1,220 @@
+@charset "UTF-8";
+#campaign{
+    display: block;
+    background-color: #fff
+}
+.swiper[active] .campaign__grid .swiper-slide {
+	box-sizing: border-box;
+	height: unset;
+	max-width: 34rem
+}
+@media (min-width: 32.5em) {
+	.swiper[active] .campaign__grid .swiper-slide {
+		max-width: 40rem
+	}
+}
+.swiper[active] .campaign__grid .campaign__item {
+	height: 100%
+}
+
+.campaign__header {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+	font-weight: 1000;
+	padding-bottom: 3rem;
+	padding-top: 4rem;
+	position: relative;
+	text-align: center;
+	z-index: 1
+}
+@media (min-width: 48em) {
+	.campaign__header {
+		padding-top: 8.7rem;
+		padding-bottom: 12.3rem
+	}
+}
+.campaign__subtitle {
+	color: #573F1C;
+	font-size: 1.3rem;
+    font-weight: 900;
+	letter-spacing: 1.95px;
+	line-height: 1.54;
+	margin-bottom: 1rem
+}
+@media (min-width: 48em) {
+	.campaign__subtitle {
+		margin-bottom: 0
+	}
+}
+.campaign__heading {
+    color: #573F1C;
+	font-family: 'Zen Maru Gothic', serif;
+    font-weight: 1000;
+    font-size: clamp(2rem, 1.607rem + 1.308vw, 4rem);
+    display: flex;
+    justify-content: center;
+    position: relative
+}
+
+@media (min-width: 48rem) {
+	.campaign__heading {
+		color: #573F1C;
+		letter-spacing: 3px;
+		line-height: 1.28
+	}
+}
+.img__speech-bubble{
+    width: 40%;
+    position: absolute;
+    top:0;
+    left: -9rem
+}
+@media(max-width: 30.99rem) {
+    .img__speech-bubble{
+    width: 40%;
+    position: absolute;
+    top: 0.3rem;
+    left: -4.25rem
+}
+}
+
+@keyframes jump_animation {
+  0%  {
+    transform: scale(1.0, 1.0) translate(0, 0);
+  }
+  15% {
+    transform: scale(0.98, 0.9) translate(0, 5px);
+  }
+  30% {
+    transform: scale(1.02, 1.0) translate(0, 8px);
+  }
+  50% {transform: scale(0.98, 1.05) translate(0, -8px);
+  }
+  70% {
+    transform: scale(1.0, 0.9) translate(0, 5px);
+  }
+  100% {
+    transform: scale(1.0, 1.0) translate(0, 0);
+  }
+  0%, 100% {
+    opacity: 1;
+  }
+}
+.campaign__item__heading{
+	font-family: 'Zen Maru Gothic';
+    text-align: center;
+    position: relative;
+    font-size: 2rem;
+    
+}
+.campaign__item__heading::after{
+    content: "";
+    display: inline-block;
+    width: 3rem;
+    height: 1rem;
+    background-image: url("../img/line_yellow.svg");
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 3.5rem;
+    left: 50%;
+    transform: translate(-50%, -50%);    
+}
+
+.campaign__item:nth-child(3) .campaign__item__heading::after{
+    content: "";
+    display: inline-block;
+    width: 3rem;
+    height: 1rem;
+    background-image: url("../img/line_brown.svg");
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 3.5rem;
+    left: 50%;
+    transform: translate(-50%, -50%);    
+}
+#campaign .product-card__description{
+	border-radius: 1rem;
+	padding: 2.5rem 0 2.5rem 1rem;
+} 
+.application-method{
+	height: auto;
+	margin: 0 auto;
+	padding-left: 0;
+}
+.application-method img{
+	display: block;
+	border-radius: 1rem;
+	object-fit: cover;
+	margin-top: 2rem
+}
+.application-method li{
+	font-family: 'Zen Maru Gothic';
+	padding: 0.5rem 0 0.5rem 1.5rem;
+	position: relative;
+	
+}
+.list-icon{
+	display: inline-block;
+	width: 20px;
+	height: 20px;
+	background-image: url("../img/coockie-icon.svg");
+	background-repeat: no-repeat;
+	position: absolute;
+	top: 0.7rem;
+	left: -1rem;
+	margin-left: 1rem
+}
+.method-number{
+	font-family: 'Nunito', sans-serif;
+	font-weight: 1000;
+	font-size: 1rem;
+	letter-spacing: .9px;
+	line-height: 1.22;
+	text-align: left;
+	z-index: 2;
+	position: relative;
+	text-transform: uppercase
+}
+.text-on-img{
+	display: flex
+}
+.img_text-on-img{
+	position: relative;
+}
+.text_text-on-img{
+	position: absolute;
+	top: 60%;
+	right: 13%;
+	rotate: 15deg;
+	font-family: 'Nunito', sans-serif;
+	font-weight: 1000;
+	font-size: 1.5rem;
+}
+.swiper-pagination-horizontal {
+	align-items: center;
+	display: flex;
+	justify-content: center;
+	padding-top: 1rem
+}
+/*@media (min-width: 48em) {
+	#campaign .swiper-pagination-horizontal {
+		padding-top: 0;
+		margin-top: 25rem;
+	}
+}*/
+.swiper-pagination-bullet {
+	background-color: #D8C99B;
+	height: 1.4rem;
+	margin: 0.5rem;
+	width: 1.4rem
+}
+ .swiper-pagination-bullet.swiper-pagination-bullet-active {
+	background-color: #FFE471
+}
+@media (min-width: 73rem) {
+	 .swiper-pagination-bullet{
+		display: none
+	}
+}

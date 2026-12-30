@@ -1,0 +1,267 @@
+@charset "UTF-8";
+/* CSS Document */
+body{
+    font-size: 14px!important
+}
+
+.page-width {
+	max-width: 160rem;
+	margin: 0 auto;
+	padding-left: 1.9rem;
+	padding-right: 1.9rem;
+	width: 100%
+}
+@media (min-width: 48em) {
+	.page-width {
+		padding-left: 5rem;
+		padding-right: 5rem
+	}
+}
+@media (min-width: 64em) {
+	.page-width {
+		padding-left: 7rem;
+		padding-right: 7rem
+	}
+}
+.h2{
+    text-align: center
+}
+ul{
+    list-style: none
+}
+.section-bottom{
+    padding-bottom: 10.7rem
+}
+.section__container{
+    padding-top: 10.7rem;
+    padding-bottom: 10.7rem
+}
+:root {
+--wave-height: 13.4vw;
+}
+.wave{
+position:relative;
+height:200px;
+background:#F9FADF;
+}
+.wave2{
+position:relative;
+height:200px;
+background:#573F1C;
+}
+.wave3{
+position: relative;
+height: 200px;
+background: transparent
+}
+canvas{
+position: absolute;
+bottom: -10px;
+left:0;
+width: 100%;
+}
+
+@keyframes marquee {
+	0% {
+		transform: translate3d(calc(-25% + 20vw), 0, 0)
+	}
+	to {
+		transform: translate3d(calc(-50% + 20vw), 0, 0)
+	}
+}
+.logo-stamp{
+	width: 30%;
+}
+@media(min-width: 30.99rem) and (max-width: 73.99rem) {
+    .logo-stamp{
+	width: 60%;
+    }
+}
+@media(max-width: 30.99rem) {
+    .logo-stamp{
+	width: 100%;
+    }
+}
+.btn-container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 5rem;
+    margin-top: 3rem;
+}
+.btn-otameshi{
+    width: 600px;
+    height: auto;
+    background-size: contain;
+    cursor: pointer;
+	outline: none;
+    transition: transform 0.3s ease;
+    z-index: 100
+}
+@media(max-width: 54.99rem) {
+	.btn-otameshi{
+		width: 600px;
+	}
+}
+@media(max-width: 30.99rem) {
+	.btn-otameshi{
+		width: 100%
+	}
+}
+ .btn-otameshi img:active {
+    transform: scale(0.95); 
+  }
+
+.btn-teikibin{
+    width: 600px;
+    height: auto;
+    background-size: contain;
+    cursor: pointer;
+	outline: none;
+    transition: transform 0.3s ease;
+    z-index: 100;
+}
+@media(max-width: 54.99rem) {
+	.btn-teikibin{
+		width: 600px;
+	}
+}
+@media(max-width: 30.99rem) {
+	.btn-teikibin{
+		width: 100%
+	}
+}
+.btn-teikibin img:active {
+    transform: scale(0.95)
+  }
+.rotatefront span:nth-child(1) {
+    background: #FEE471;
+    color: #573F1C;
+    transform: rotateX(0deg);
+    transform-origin: 0 50% -25px;
+}
+
+.rotatefront:hover span:nth-child(1) {
+    transform: rotateX(-90deg);
+}
+.rotatefront span:nth-child(2) {
+    background: #573F1C;
+    color: #fff;
+    transform: rotateX(90deg);
+    transform-origin: 0 50% -25px;
+}
+
+
+.rotatefront:hover span:nth-child(2) {
+    transform: rotateX(0deg);
+}
+
+.oyatsushindan-btn{  
+    position: fixed;
+	right: 40px;
+    bottom: 40px;
+    z-index: 9998;
+    }
+.oyatsushindan-btn.btn-animation.is-animated {
+  animation: btn-animation 2s ease-in-out infinite;
+}
+
+@keyframes btn-animation {
+  0%  {
+    transform: scale(1.0, 1.0) translate(0, 0);
+  }
+  15% {
+    transform: scale(0.98, 0.9) translate(0, 5px);
+  }
+  30% {
+    transform: scale(1.02, 1.0) translate(0, 8px);
+  }
+  50% {transform: scale(0.98, 1.05) translate(0, -8px);
+  }
+  70% {
+    transform: scale(1.0, 0.9) translate(0, 5px);
+  }
+  100% {
+    transform: scale(1.0, 1.0) translate(0, 0);
+  }
+  0%, 100% {
+    opacity: 1;
+  }
+}
+
+.oyatsushindan-btn img{
+    width: 10vw;
+    height: 10vw;
+    border-radius: 1.5rem;
+}
+@media (max-width: 30.99rem) {
+	.oyatsushindan-btn img{
+		width: 25vw;
+		height: 25vw
+	}
+}
+
+.swiper[active] {
+	margin-left: auto;
+	margin-right: auto;
+	position: relative;
+	overflow: hidden;
+	list-style: none;
+	padding: 0;
+	display: block;
+	z-index: 1
+}
+.swiper[active] .swiper-wrapper {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	z-index: 1;
+	display: flex;
+	transition-property: transform;
+	box-sizing: content-box
+}
+.swiper[active] .swiper-android .swiper-slide, .swiper[active] .swiper-wrapper {
+	transform: translateZ(0)
+}
+.swiper[active] .swiper-pointer-events {
+	touch-action: pan-y
+}
+.swiper[active] .swiper-pointer-events.swiper-vertical {
+	touch-action: pan-x
+}
+.swiper[active] .swiper-slide {
+	flex-shrink: 0;
+	width: 100%;
+	height: 100%;
+	position: relative;
+	transition-property: transform
+}
+.swiper[active] .swiper-slide-invisible-blank {
+	visibility: hidden
+}
+.swiper[active] .swiper-autoheight, .swiper[active] .swiper-autoheight .swiper-slide {
+	height: auto
+}
+.swiper[active] .swiper-autoheight .swiper-wrapper {
+	align-items: flex-start;
+	transition-property: transform, height
+}
+.swiper[active] .swiper-pagination-bullet {
+	display: block;
+	cursor: pointer;
+	border-radius: 50%;
+	margin: 0.5rem;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	user-select: none
+}
+
+#loading{
+    background-color: #F9FAE0;
+	position: fixed;
+	inset: 0;
+	z-index: 9999;
+	display: grid;
+	place-items: center
+}

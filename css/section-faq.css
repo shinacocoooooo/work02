@@ -1,0 +1,126 @@
+@charset "UTF-8";
+/* CSS Document */
+#fap{
+    background-color: #573F1C
+}
+.faq_header {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+    gap: 2rem;
+	margin: 2rem 0 4rem
+}
+@media (min-width: 48em) {
+	.faq_header {
+		padding-top: 8.7rem;
+		padding-bottom: 5.3rem;
+		margin: 0 auto
+	}
+}
+.faq__heading {
+	color: #fff;
+	font-family: 'Zen Maru Gothic', serif;
+    font-weight: 900;
+    font-size: clamp(2rem, 1.607rem + 1.308vw, 4rem);
+	line-height: 1.3;
+	text-align: center;
+	text-transform: capitalize;
+	display: inline-block;
+}
+@media (min-width: 48em) {
+	.faq__heading {
+		letter-spacing: 3px;
+		line-height: 1.28
+	}
+}
+.faq__subtitle{
+	display: inline-block;
+    font-size: 1.3rem;
+    font-weight: bold;
+	color: #573F1C;
+	text-align: center
+}
+.faq-wrapper{
+    border-radius: 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.faq-container{
+    background-color: #F9FAE0;
+    color: #573F1C;
+/*    border-bottom: 1px solid rgba(165, 131, 56, .2);*/
+	border-radius: 1rem;
+	margin-bottom: 1rem;
+}
+
+.faq__btn{
+    background-color: #F9FAE0;
+    color: #573F1C;
+    display: block;
+    width: 100%;
+    border: none;
+    padding: 1.125rem 0 1.125rem 1.5625rem;
+    cursor: pointer;
+    position: relative;
+	border-radius: 1rem;
+    font-family: 'Zen Maru Gothic', serif;
+    text-align: left;
+
+}
+@media (max-width: 30.99rem){
+	.faq__btn{
+	padding: 1.125rem 4rem;
+	}
+}
+.faq__btn:hover{
+    background-color: #FFE471
+}
+.faq__btn::before,
+.faq__btn::after{
+    content: "";
+    position: absolute;
+    display: block;
+    width: 16px;
+    height: 2px; 
+    background-color: #573F1C;
+    right: 1rem;
+    top: 1.825rem
+}
+.faq__btn::after{
+    opacity: 1;
+    transform: rotate(90deg);
+    transition: all 0.3s;
+	top: 1.825rem
+}
+.faq__btn.show::after{
+    opacity: 0;
+    transform: none
+}
+.faq-answer p{
+    padding-top: 0;
+    padding-bottom: 0;
+    line-height: 0;
+    opacity: 0;
+    transition: all 0.3s
+}
+.faq-answer.show p{
+	font-family: 'Zen Maru Gothic', serif;
+    padding: 1.125rem 4.5rem;
+    line-height: 1.7;
+    opacity: 1;
+    transform: none;
+
+}
+.faq-container .method-number::after{
+    content: "";
+    display: inline-block;
+    width: 1.5rem;
+    height: 1rem;
+    background-image: url("../img/line_brown.svg");
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 1.5rem;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
